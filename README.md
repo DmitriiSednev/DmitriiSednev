@@ -16,21 +16,21 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) `image-text-to-text` | ❤️ 6,755 | ⬇️ 211,843 |
-| [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) `text-generation` | ❤️ 857 | ⬇️ 554,366 |
-| [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) `image-text-to-text` | ❤️ 1,750 | ⬇️ 3,926,671 |
-| [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3) | ❤️ 1,517 | ⬇️ 888,085 |
-| [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) `image-to-video` | ❤️ 13,971 | ⬇️ 3,063,511 |
+| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) `image-text-to-text` | ❤️ 6,806 | ⬇️ 211,843 |
+| [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) `text-generation` | ❤️ 895 | ⬇️ 554,366 |
+| [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) `image-text-to-text` | ❤️ 1,761 | ⬇️ 3,926,671 |
+| [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3) | ❤️ 1,533 | ⬇️ 888,085 |
+| [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) `image-to-video` | ❤️ 14,000 | ⬇️ 3,063,511 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
-- [Tokenisation is not in APX](http://arxiv.org/abs/2611.34938v1) · `2026-11-25`
-- [Can image generation help visual reasoning? An empirical study](http://arxiv.org/abs/2611.34935v1) · `2026-11-25`
-- [Diverse Alternative Reasoning Traces for Hard Math Problems](http://arxiv.org/abs/2611.34928v1) · `2026-11-25`
-- [Mixture-of-Loops Transformer](http://arxiv.org/abs/2611.34923v1) · `2026-11-25`
-- [$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents](http://arxiv.org/abs/2611.34920v1) · `2026-11-25`
+- [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harne...](http://arxiv.org/abs/2611.37957v1) · `2026-11-27`
+- [Native Position Reindexing for Sparse Attention](http://arxiv.org/abs/2611.37952v1) · `2026-11-27`
+- [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](http://arxiv.org/abs/2611.37942v1) · `2026-11-27`
+- [Bench the Weights: Can AI Agents Debug Neural Networks?](http://arxiv.org/abs/2611.37936v1) · `2026-11-27`
+- [Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks](http://arxiv.org/abs/2611.37917v1) · `2026-11-27`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-11-30 02:57 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-11-30 10:54 MSK</sub>
 
 <!--DIGEST:END-->
 
