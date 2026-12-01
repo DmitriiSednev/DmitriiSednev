@@ -16,21 +16,21 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) `image-text-to-text` | ❤️ 6,924 | ⬇️ 241,735 |
-| [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) `text-generation` | ❤️ 990 | ⬇️ 659,285 |
-| [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3) | ❤️ 1,574 | ⬇️ 966,925 |
-| [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) `image-text-to-text` | ❤️ 1,816 | ⬇️ 4,246,128 |
-| [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) `image-to-image` | ❤️ 506 | ⬇️ 2,958 |
+| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) `image-text-to-text` | ❤️ 7,014 | ⬇️ 241,735 |
+| [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) `text-generation` | ❤️ 1,038 | ⬇️ 659,285 |
+| [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3) | ❤️ 1,593 | ⬇️ 966,925 |
+| [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) `image-text-to-text` | ❤️ 1,833 | ⬇️ 4,246,128 |
+| [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) `image-to-image` | ❤️ 541 | ⬇️ 2,958 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
-- [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harne...](http://arxiv.org/abs/2611.37957v1) · `2026-11-27`
-- [Native Position Reindexing for Sparse Attention](http://arxiv.org/abs/2611.37952v1) · `2026-11-27`
-- [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](http://arxiv.org/abs/2611.37942v1) · `2026-11-27`
-- [Bench the Weights: Can AI Agents Debug Neural Networks?](http://arxiv.org/abs/2611.37936v1) · `2026-11-27`
-- [Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks](http://arxiv.org/abs/2611.37917v1) · `2026-11-27`
+- [When and Why Muon Wins: A Complexity-Theoretic Separation from SGD](http://arxiv.org/abs/2611.41906v1) · `2026-11-30`
+- [QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers](http://arxiv.org/abs/2611.41884v1) · `2026-11-30`
+- [Seen Is Set in Stone: Do LLM Agents Know When Not to Look?](http://arxiv.org/abs/2611.41883v1) · `2026-11-30`
+- [Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token C...](http://arxiv.org/abs/2611.41874v1) · `2026-11-30`
+- [Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer](http://arxiv.org/abs/2611.41870v1) · `2026-11-30`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-01 00:12 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-01 13:40 MSK</sub>
 
 <!--DIGEST:END-->
 
