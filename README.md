@@ -16,17 +16,21 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) `image-text-to-text` | ❤️ 7,194 | ⬇️ 264,829 |
-| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) `text-generation` | ❤️ 994 | ⬇️ 41 |
-| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) `image-text-to-text` | ❤️ 1,045 | ⬇️ 206 |
-| [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) `text-generation` | ❤️ 1,164 | ⬇️ 793,413 |
-| [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) `image-to-image` | ❤️ 620 | ⬇️ 4,002 |
+| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) `text-generation` | ❤️ 1,800 | ⬇️ 10,312 |
+| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) `image-text-to-text` | ❤️ 1,451 | ⬇️ 20,060 |
+| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) `image-text-to-text` | ❤️ 3,951 | ⬇️ 300,528 |
+| [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) `text-generation` | ❤️ 1,096 | ⬇️ 962,541 |
+| [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) `image-to-image` | ❤️ 579 | ⬇️ 7,870 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
-- _arXiv API unavailable: HTTP Error 403: Forbidden_
+- [Grounded Policy Learning for Computer Use Agents](http://arxiv.org/abs/2612.04357v1) · `2026-12-02`
+- [What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges ...](http://arxiv.org/abs/2612.04322v1) · `2026-12-02`
+- [Unwrite: Deleting Records from Linear Attention Memory without Replay](http://arxiv.org/abs/2612.04321v1) · `2026-12-02`
+- [Generative Curriculum Learning](http://arxiv.org/abs/2612.04319v1) · `2026-12-02`
+- [Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface](http://arxiv.org/abs/2612.04309v1) · `2026-12-02`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-02 11:45 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-03 14:17 MSK</sub>
 
 <!--DIGEST:END-->
 
