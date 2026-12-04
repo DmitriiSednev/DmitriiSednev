@@ -16,11 +16,11 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 3,629 | ⬇️ 12 |
-| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) `text-generation` | ❤️ 2,167 | ⬇️ 10,312 |
-| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) `image-text-to-text` | ❤️ 1,730 | ⬇️ 20,060 |
-| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) `image-text-to-text` | ❤️ 1,145 | ⬇️ 0 |
-| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) `image-text-to-text` | ❤️ 4,105 | ⬇️ 300,528 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 4,219 | ⬇️ 12 |
+| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) `text-generation` | ❤️ 2,238 | ⬇️ 10,312 |
+| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) `image-text-to-text` | ❤️ 1,803 | ⬇️ 20,060 |
+| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) `image-text-to-text` | ❤️ 1,404 | ⬇️ 0 |
+| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) `image-text-to-text` | ❤️ 3,967 | ⬇️ 300,528 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
@@ -30,7 +30,7 @@
 - [Rethinking Text Simplification Evaluation as Preference Learning](http://arxiv.org/abs/2612.06254v1) · `2026-12-03`
 - [Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification f...](http://arxiv.org/abs/2612.06243v1) · `2026-12-03`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-04 19:51 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-05 02:47 MSK</sub>
 
 <!--DIGEST:END-->
 
