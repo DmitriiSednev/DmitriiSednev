@@ -16,21 +16,21 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 6,222 | ⬇️ 133,411 |
-| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) `text-generation` | ❤️ 2,606 | ⬇️ 27,306 |
-| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) `image-text-to-text` | ❤️ 2,308 | ⬇️ 14,430,809 |
-| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) `image-text-to-text` | ❤️ 2,643 | ⬇️ 28,491 |
-| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) `image-text-to-text` | ❤️ 1,304 | ⬇️ 3,389,710 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 6,536 | ⬇️ 133,411 |
+| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) `image-text-to-text` | ❤️ 2,505 | ⬇️ 14,430,809 |
+| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) `text-generation` | ❤️ 2,676 | ⬇️ 27,306 |
+| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) `image-text-to-text` | ❤️ 2,742 | ⬇️ 28,491 |
+| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) `image-text-to-text` | ❤️ 1,461 | ⬇️ 3,389,710 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
-- [Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality](http://arxiv.org/abs/2612.07921v1) · `2026-12-04`
-- [Sparse Autoencoder Features Causally Influence Active-Site Token Predictions](http://arxiv.org/abs/2612.07896v1) · `2026-12-04`
-- [gender-predict: An open, offline tool for inferring gender from full names, with docume...](http://arxiv.org/abs/2612.07866v1) · `2026-12-04`
-- [LLMs for Reliable and Robust Emotion Annotations in Financial Corpora](http://arxiv.org/abs/2612.07863v1) · `2026-12-04`
-- [Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Ra...](http://arxiv.org/abs/2612.07862v1) · `2026-12-04`
+- [ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-E...](http://arxiv.org/abs/2612.09233v1) · `2026-12-05`
+- [Imperio Argentina no es un nombre de PER. An analysis of spans in Spanish NER datasets](http://arxiv.org/abs/2612.09226v1) · `2026-12-05`
+- [Rarity is Specificity: A Zipf Scaling Law of Context for Rare Words in Large Language M...](http://arxiv.org/abs/2612.09209v1) · `2026-12-05`
+- [Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance](http://arxiv.org/abs/2612.09200v1) · `2026-12-05`
+- [Does Glyph Form Date Chinese Bronze Inscriptions? Controlling for Lexicon and Medium](http://arxiv.org/abs/2612.09105v1) · `2026-12-05`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-07 18:00 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-08 07:13 MSK</sub>
 
 <!--DIGEST:END-->
 
