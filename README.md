@@ -16,21 +16,21 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 7,035 | ⬇️ 155,467 |
-| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) `image-text-to-text` | ❤️ 2,731 | ⬇️ 17,046,819 |
-| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) `text-generation` | ❤️ 2,746 | ⬇️ 31,798 |
-| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) `image-text-to-text` | ❤️ 1,718 | ⬇️ 4,287,411 |
-| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) `image-text-to-text` | ❤️ 1,072 | ⬇️ 951,905 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 7,343 | ⬇️ 185,717 |
+| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) `image-text-to-text` | ❤️ 2,881 | ⬇️ 19,657,794 |
+| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) `text-generation` | ❤️ 2,823 | ⬇️ 35,188 |
+| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) `image-text-to-text` | ❤️ 1,952 | ⬇️ 5,282,855 |
+| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) `image-text-to-text` | ❤️ 1,194 | ⬇️ 1,597,387 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
-- [Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own](http://arxiv.org/abs/2612.11691v1) · `2026-12-07`
-- [MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding](http://arxiv.org/abs/2612.11687v1) · `2026-12-07`
-- [HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models](http://arxiv.org/abs/2612.11675v1) · `2026-12-07`
-- [SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility ...](http://arxiv.org/abs/2612.11651v1) · `2026-12-07`
-- [Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grou...](http://arxiv.org/abs/2612.11646v1) · `2026-12-07`
+- [AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](http://arxiv.org/abs/2612.13684v1) · `2026-12-08`
+- [Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of ...](http://arxiv.org/abs/2612.13673v1) · `2026-12-08`
+- [Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](http://arxiv.org/abs/2612.13667v1) · `2026-12-08`
+- [A standardized schema for automated meta-analysis of white-matter tracts literature](http://arxiv.org/abs/2612.13658v1) · `2026-12-08`
+- [The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or ...](http://arxiv.org/abs/2612.13623v1) · `2026-12-08`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-09 05:28 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-09 19:22 MSK</sub>
 
 <!--DIGEST:END-->
 
