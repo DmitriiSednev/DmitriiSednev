@@ -16,21 +16,21 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 7,973 | ⬇️ 214,555 |
-| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) `image-text-to-text` | ❤️ 3,212 | ⬇️ 22,053,345 |
-| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) `image-text-to-text` | ❤️ 2,484 | ⬇️ 6,120,465 |
-| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) `image-text-to-text` | ❤️ 1,424 | ⬇️ 2,238,683 |
-| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) `image-text-to-text` | ❤️ 3,079 | ⬇️ 35,075 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 8,317 | ⬇️ 244,580 |
+| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) `image-text-to-text` | ❤️ 3,341 | ⬇️ 24,144,575 |
+| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) `image-text-to-text` | ❤️ 2,858 | ⬇️ 7,178,563 |
+| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) `image-text-to-text` | ❤️ 1,610 | ⬇️ 2,793,716 |
+| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) `image-text-to-text` | ❤️ 3,122 | ⬇️ 36,815 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
-- [Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](http://arxiv.org/abs/2612.15491v1) · `2026-12-09`
-- [Training LLMs to Guide Research by Studying AI Research Papers](http://arxiv.org/abs/2612.15445v1) · `2026-12-09`
-- [Can Language Models Learn from Failures Alone at Test Time?](http://arxiv.org/abs/2612.15433v1) · `2026-12-09`
-- [When English Says Only "You": Script and Social Register in LLM Generation](http://arxiv.org/abs/2612.15419v1) · `2026-12-09`
-- [MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing](http://arxiv.org/abs/2612.15402v1) · `2026-12-09`
+- [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reaso...](http://arxiv.org/abs/2612.17319v1) · `2026-12-10`
+- [ATLAS: Agentic ASR Tuning for Research Labor Scaling](http://arxiv.org/abs/2612.17287v1) · `2026-12-10`
+- [Intervened partial replay for multi-turn agent trajectory repair](http://arxiv.org/abs/2612.17271v1) · `2026-12-10`
+- [Combinatorial grammar without lexical conservation in the Voynich codex](http://arxiv.org/abs/2612.17262v1) · `2026-12-10`
+- [Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth](http://arxiv.org/abs/2612.17256v1) · `2026-12-10`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-11 02:57 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-11 17:51 MSK</sub>
 
 <!--DIGEST:END-->
 
