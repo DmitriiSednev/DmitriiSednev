@@ -16,11 +16,11 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 8,317 | ⬇️ 244,580 |
-| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) `image-text-to-text` | ❤️ 3,341 | ⬇️ 24,144,575 |
-| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) `image-text-to-text` | ❤️ 2,858 | ⬇️ 7,178,563 |
-| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) `image-text-to-text` | ❤️ 1,610 | ⬇️ 2,793,716 |
-| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) `image-text-to-text` | ❤️ 3,122 | ⬇️ 36,815 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 8,672 | ⬇️ 244,580 |
+| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) `image-text-to-text` | ❤️ 3,491 | ⬇️ 24,144,575 |
+| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) `image-text-to-text` | ❤️ 1,813 | ⬇️ 2,793,716 |
+| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) `image-text-to-text` | ❤️ 3,118 | ⬇️ 7,178,563 |
+| [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) `image-to-image` | ❤️ 853 | ⬇️ 3,749 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
@@ -30,7 +30,7 @@
 - [Combinatorial grammar without lexical conservation in the Voynich codex](http://arxiv.org/abs/2612.17262v1) · `2026-12-10`
 - [Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth](http://arxiv.org/abs/2612.17256v1) · `2026-12-10`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-11 17:51 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-12 10:35 MSK</sub>
 
 <!--DIGEST:END-->
 
