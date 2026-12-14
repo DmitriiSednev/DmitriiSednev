@@ -16,11 +16,11 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 9,353 | ⬇️ 290,818 |
-| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) `image-text-to-text` | ❤️ 2,105 | ⬇️ 4,099,129 |
-| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) `image-text-to-text` | ❤️ 3,776 | ⬇️ 28,462,711 |
-| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) `image-text-to-text` | ❤️ 3,493 | ⬇️ 10,046,735 |
-| [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) `image-to-image` | ❤️ 1,021 | ⬇️ 6,432 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 9,576 | ⬇️ 313,071 |
+| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) `image-text-to-text` | ❤️ 1,846 | ⬇️ 0 |
+| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) `image-text-to-text` | ❤️ 3,595 | ⬇️ 11,152,849 |
+| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) `image-text-to-text` | ❤️ 3,859 | ⬇️ 30,442,817 |
+| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) `image-text-to-text` | ❤️ 2,153 | ⬇️ 4,500,767 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
@@ -30,7 +30,7 @@
 - [No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines](http://arxiv.org/abs/2612.18892v1) · `2026-12-11`
 - [Multi-Stream Residuals Carry Their Own Bias](http://arxiv.org/abs/2612.18878v1) · `2026-12-11`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-14 07:57 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-15 01:16 MSK</sub>
 
 <!--DIGEST:END-->
 
