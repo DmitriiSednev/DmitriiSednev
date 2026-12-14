@@ -16,21 +16,21 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 9,077 | ⬇️ 290,818 |
-| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) `image-text-to-text` | ❤️ 1,991 | ⬇️ 4,099,129 |
-| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) `image-text-to-text` | ❤️ 3,662 | ⬇️ 28,462,711 |
-| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) `image-text-to-text` | ❤️ 3,357 | ⬇️ 10,046,735 |
-| [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) `image-to-image` | ❤️ 950 | ⬇️ 6,432 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 9,353 | ⬇️ 290,818 |
+| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) `image-text-to-text` | ❤️ 2,105 | ⬇️ 4,099,129 |
+| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) `image-text-to-text` | ❤️ 3,776 | ⬇️ 28,462,711 |
+| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) `image-text-to-text` | ❤️ 3,493 | ⬇️ 10,046,735 |
+| [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) `image-to-image` | ❤️ 1,021 | ⬇️ 6,432 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
-- [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reaso...](http://arxiv.org/abs/2612.17319v1) · `2026-12-10`
-- [ATLAS: Agentic ASR Tuning for Research Labor Scaling](http://arxiv.org/abs/2612.17287v1) · `2026-12-10`
-- [Intervened partial replay for multi-turn agent trajectory repair](http://arxiv.org/abs/2612.17271v1) · `2026-12-10`
-- [Combinatorial grammar without lexical conservation in the Voynich codex](http://arxiv.org/abs/2612.17262v1) · `2026-12-10`
-- [Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth](http://arxiv.org/abs/2612.17256v1) · `2026-12-10`
+- [True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and...](http://arxiv.org/abs/2612.19027v1) · `2026-12-11`
+- [Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance...](http://arxiv.org/abs/2612.18963v1) · `2026-12-11`
+- [Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges](http://arxiv.org/abs/2612.18915v1) · `2026-12-11`
+- [No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines](http://arxiv.org/abs/2612.18892v1) · `2026-12-11`
+- [Multi-Stream Residuals Carry Their Own Bias](http://arxiv.org/abs/2612.18878v1) · `2026-12-11`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-13 16:09 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-14 07:57 MSK</sub>
 
 <!--DIGEST:END-->
 
