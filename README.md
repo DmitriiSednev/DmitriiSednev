@@ -16,21 +16,21 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) `image-text-to-text` | ❤️ 3,269 | ⬇️ 44,508 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 10,171 | ⬇️ 355,962 |
-| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) `image-text-to-text` | ❤️ 4,033 | ⬇️ 13,017,502 |
-| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) `image-text-to-text` | ❤️ 2,363 | ⬇️ 5,044,120 |
-| [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) `text-to-audio` | ❤️ 984 | ⬇️ 7,849 |
+| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) `image-text-to-text` | ❤️ 3,364 | ⬇️ 44,508 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 10,224 | ⬇️ 355,962 |
+| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) `image-text-to-text` | ❤️ 4,079 | ⬇️ 13,017,502 |
+| [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) `text-to-audio` | ❤️ 1,010 | ⬇️ 7,849 |
+| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) `image-text-to-text` | ❤️ 2,387 | ⬇️ 5,044,120 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
-- [SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Util...](http://arxiv.org/abs/2612.25141v1) · `2026-12-15`
-- [The Case for Machine Cognition](http://arxiv.org/abs/2612.25135v1) · `2026-12-15`
-- [Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry](http://arxiv.org/abs/2612.25128v1) · `2026-12-15`
-- [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](http://arxiv.org/abs/2612.25092v1) · `2026-12-15`
-- [Theta: A Foundation Model of Neural Networks](http://arxiv.org/abs/2612.25075v1) · `2026-12-15`
+- [Sampling a Language Model by Perturbing Its Weights](http://arxiv.org/abs/2612.27227v1) · `2026-12-16`
+- [Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](http://arxiv.org/abs/2612.27214v1) · `2026-12-16`
+- [Conformal Prediction Under Calibration Data Leakage in Language Models](http://arxiv.org/abs/2612.27189v1) · `2026-12-16`
+- [Object-side Representation Engineering: Social Representations and their Function in La...](http://arxiv.org/abs/2612.27167v1) · `2026-12-16`
+- [Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels](http://arxiv.org/abs/2612.27149v1) · `2026-12-16`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-17 03:52 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-17 10:04 MSK</sub>
 
 <!--DIGEST:END-->
 
