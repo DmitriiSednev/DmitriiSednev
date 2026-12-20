@@ -16,11 +16,11 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) `image-text-to-text` | ❤️ 4,127 | ⬇️ 110,420 |
-| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) `image-text-to-text` | ❤️ 1,809 | ⬇️ 15,516 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 10,779 | ⬇️ 423,983 |
-| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 855 | ⬇️ 4,645 |
-| [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) `image-text-to-text` | ❤️ 669 | ⬇️ 4,434 |
+| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) `image-text-to-text` | ❤️ 4,179 | ⬇️ 121,760 |
+| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) `image-text-to-text` | ❤️ 1,849 | ⬇️ 20,465 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 10,824 | ⬇️ 439,362 |
+| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 914 | ⬇️ 14,907 |
+| [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) `image-text-to-text` | ❤️ 687 | ⬇️ 5,548 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
@@ -30,7 +30,7 @@
 - [Executable annotations of SAE features](http://arxiv.org/abs/2612.29416v1) · `2026-12-17`
 - [DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](http://arxiv.org/abs/2612.29415v1) · `2026-12-17`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-20 09:04 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-20 14:58 MSK</sub>
 
 <!--DIGEST:END-->
 
