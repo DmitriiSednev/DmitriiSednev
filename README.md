@@ -16,21 +16,21 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) `image-text-to-text` | ❤️ 4,314 | ⬇️ 121,760 |
-| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) `image-text-to-text` | ❤️ 1,995 | ⬇️ 20,465 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 10,926 | ⬇️ 439,362 |
-| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 1,080 | ⬇️ 14,907 |
-| [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) `image-text-to-text` | ❤️ 737 | ⬇️ 5,548 |
+| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) `image-text-to-text` | ❤️ 4,374 | ⬇️ 121,760 |
+| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) `image-text-to-text` | ❤️ 2,045 | ⬇️ 20,465 |
+| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 1,150 | ⬇️ 14,907 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 10,961 | ⬇️ 439,362 |
+| [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) `image-text-to-text` | ❤️ 760 | ⬇️ 5,548 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
-- [On Post-Hoc Dimensionality Reduction of Text Embeddings](http://arxiv.org/abs/2612.29450v1) · `2026-12-17`
-- [Joint Discrete Diffusion](http://arxiv.org/abs/2612.29437v1) · `2026-12-17`
-- [Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding](http://arxiv.org/abs/2612.29421v1) · `2026-12-17`
-- [Executable annotations of SAE features](http://arxiv.org/abs/2612.29416v1) · `2026-12-17`
-- [DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](http://arxiv.org/abs/2612.29415v1) · `2026-12-17`
+- [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](http://arxiv.org/abs/2612.31328v1) · `2026-12-18`
+- [LARVAE: Lightweight Aligned Residual Variational Autoencoders](http://arxiv.org/abs/2612.31244v1) · `2026-12-18`
+- [From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Explo...](http://arxiv.org/abs/2612.31243v1) · `2026-12-18`
+- [jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities](http://arxiv.org/abs/2612.31221v1) · `2026-12-18`
+- [Easy Scaling with Batched Transformers](http://arxiv.org/abs/2612.31170v1) · `2026-12-18`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-21 04:06 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-21 10:10 MSK</sub>
 
 <!--DIGEST:END-->
 
