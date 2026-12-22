@@ -16,11 +16,11 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) `image-text-to-text` | ❤️ 4,467 | ⬇️ 134,345 |
-| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) `image-text-to-text` | ❤️ 2,135 | ⬇️ 24,547 |
-| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 1,257 | ⬇️ 24,309 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 11,032 | ⬇️ 455,790 |
-| [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) `image-text-to-text` | ❤️ 781 | ⬇️ 6,537 |
+| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) `image-text-to-text` | ❤️ 2,218 | ⬇️ 24,547 |
+| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) `image-text-to-text` | ❤️ 4,531 | ⬇️ 134,345 |
+| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 1,314 | ⬇️ 24,309 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 11,104 | ⬇️ 455,790 |
+| [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) `image-text-to-text` | ❤️ 810 | ⬇️ 6,537 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
@@ -30,7 +30,7 @@
 - [jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities](http://arxiv.org/abs/2612.31221v1) · `2026-12-18`
 - [Easy Scaling with Batched Transformers](http://arxiv.org/abs/2612.31170v1) · `2026-12-18`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-21 20:49 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-22 03:22 MSK</sub>
 
 <!--DIGEST:END-->
 
