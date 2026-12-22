@@ -16,11 +16,11 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) `image-text-to-text` | ❤️ 2,328 | ⬇️ 29,753 |
-| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) `image-text-to-text` | ❤️ 4,637 | ⬇️ 152,991 |
-| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 1,421 | ⬇️ 36,579 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 11,214 | ⬇️ 475,674 |
-| [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) `text-generation` | ❤️ 795 | ⬇️ 11,344 |
+| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) `image-text-to-text` | ❤️ 2,372 | ⬇️ 29,753 |
+| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 1,462 | ⬇️ 36,579 |
+| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) `image-text-to-text` | ❤️ 4,674 | ⬇️ 152,991 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 11,270 | ⬇️ 475,674 |
+| [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) `text-generation` | ❤️ 827 | ⬇️ 11,344 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
@@ -30,7 +30,7 @@
 - [The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation](http://arxiv.org/abs/2612.35459v1) · `2026-12-21`
 - [Intellect-4](http://arxiv.org/abs/2612.35428v1) · `2026-12-21`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-22 18:45 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-23 00:23 MSK</sub>
 
 <!--DIGEST:END-->
 
