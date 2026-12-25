@@ -16,11 +16,11 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 1,849 | ⬇️ 54,301 |
-| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) `image-text-to-text` | ❤️ 2,721 | ⬇️ 38,728 |
-| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) `image-text-to-text` | ❤️ 5,050 | ⬇️ 195,267 |
-| [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) `text-generation` | ❤️ 1,058 | ⬇️ 16,410 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 11,657 | ⬇️ 516,189 |
+| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 1,888 | ⬇️ 64,525 |
+| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) `image-text-to-text` | ❤️ 2,748 | ⬇️ 47,052 |
+| [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) `text-generation` | ❤️ 1,078 | ⬇️ 18,818 |
+| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) `image-text-to-text` | ❤️ 5,086 | ⬇️ 210,061 |
+| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) `text-generation` | ❤️ 837 | ⬇️ 9,103 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
@@ -30,7 +30,7 @@
 - [At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation o...](http://arxiv.org/abs/2612.41423v1) · `2026-12-24`
 - [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](http://arxiv.org/abs/2612.41406v1) · `2026-12-24`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-25 13:12 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-25 20:37 MSK</sub>
 
 <!--DIGEST:END-->
 
