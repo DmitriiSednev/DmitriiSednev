@@ -16,11 +16,11 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) `text-generation` | ❤️ 1,147 | ⬇️ 16,497 |
-| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `automatic-speech-recognition` | ❤️ 947 | ⬇️ 0 |
-| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 2,248 | ⬇️ 90,848 |
-| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) `image-text-to-text` | ❤️ 3,018 | ⬇️ 55,069 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 12,069 | ⬇️ 582,664 |
+| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) `text-generation` | ❤️ 1,207 | ⬇️ 16,497 |
+| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `automatic-speech-recognition` | ❤️ 1,116 | ⬇️ 0 |
+| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 2,290 | ⬇️ 90,848 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 12,146 | ⬇️ 582,664 |
+| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) `image-text-to-text` | ❤️ 3,074 | ⬇️ 55,069 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
@@ -30,7 +30,7 @@
 - [At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation o...](http://arxiv.org/abs/2612.41423v1) · `2026-12-24`
 - [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](http://arxiv.org/abs/2612.41406v1) · `2026-12-24`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-28 19:16 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-29 03:56 MSK</sub>
 
 <!--DIGEST:END-->
 
