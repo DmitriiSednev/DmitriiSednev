@@ -16,21 +16,21 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) `text-generation` | ❤️ 1,207 | ⬇️ 16,497 |
-| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `automatic-speech-recognition` | ❤️ 1,116 | ⬇️ 0 |
-| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 2,290 | ⬇️ 90,848 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 12,146 | ⬇️ 582,664 |
-| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) `image-text-to-text` | ❤️ 3,074 | ⬇️ 55,069 |
+| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `automatic-speech-recognition` | ❤️ 1,268 | ⬇️ 0 |
+| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) `text-generation` | ❤️ 1,253 | ⬇️ 16,497 |
+| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 2,323 | ⬇️ 90,848 |
+| [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) `text-generation` | ❤️ 753 | ⬇️ 14,797 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 12,199 | ⬇️ 582,664 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
-- [RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1) · `2026-12-24`
-- [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](http://arxiv.org/abs/2612.41432v1) · `2026-12-24`
-- [Auditing LLM-as-a-Judge Biases in Decision Models](http://arxiv.org/abs/2612.41429v1) · `2026-12-24`
-- [At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation o...](http://arxiv.org/abs/2612.41423v1) · `2026-12-24`
-- [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](http://arxiv.org/abs/2612.41406v1) · `2026-12-24`
+- [AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek](http://arxiv.org/abs/2612.44674v1) · `2026-12-28`
+- [From Predictive Information to Intervention Value in Time Series Foundation Models](http://arxiv.org/abs/2612.44650v1) · `2026-12-28`
+- [Gradient-Guided Fine-Tuning](http://arxiv.org/abs/2612.44613v1) · `2026-12-28`
+- [QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution](http://arxiv.org/abs/2612.44586v1) · `2026-12-28`
+- [Beyond Bitwise Consistency: Sparse Activation Replay for Heterogeneous LLM Training](http://arxiv.org/abs/2612.44577v1) · `2026-12-28`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-29 03:56 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-29 11:06 MSK</sub>
 
 <!--DIGEST:END-->
 
