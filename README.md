@@ -16,21 +16,21 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `automatic-speech-recognition` | ❤️ 1,268 | ⬇️ 0 |
-| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) `text-generation` | ❤️ 1,253 | ⬇️ 16,497 |
-| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 2,323 | ⬇️ 90,848 |
-| [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) `text-generation` | ❤️ 753 | ⬇️ 14,797 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 12,199 | ⬇️ 582,664 |
+| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `automatic-speech-recognition` | ❤️ 1,571 | ⬇️ 0 |
+| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) `text-generation` | ❤️ 1,280 | ⬇️ 19,682 |
+| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 2,350 | ⬇️ 99,263 |
+| [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) `text-generation` | ❤️ 786 | ⬇️ 17,366 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 12,242 | ⬇️ 600,651 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
-- [AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek](http://arxiv.org/abs/2612.44674v1) · `2026-12-28`
-- [From Predictive Information to Intervention Value in Time Series Foundation Models](http://arxiv.org/abs/2612.44650v1) · `2026-12-28`
-- [Gradient-Guided Fine-Tuning](http://arxiv.org/abs/2612.44613v1) · `2026-12-28`
-- [QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution](http://arxiv.org/abs/2612.44586v1) · `2026-12-28`
-- [Beyond Bitwise Consistency: Sparse Activation Replay for Heterogeneous LLM Training](http://arxiv.org/abs/2612.44577v1) · `2026-12-28`
+- [LexA: Scaling Language Model Adaptation Beyond GPU Memory](http://arxiv.org/abs/2612.45385v1) · `2026-12-28`
+- [Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning...](http://arxiv.org/abs/2612.45380v1) · `2026-12-28`
+- [DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding](http://arxiv.org/abs/2612.45354v1) · `2026-12-28`
+- [SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from I...](http://arxiv.org/abs/2612.45349v1) · `2026-12-28`
+- [CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Sy...](http://arxiv.org/abs/2612.45348v1) · `2026-12-28`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-29 11:06 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-29 19:28 MSK</sub>
 
 <!--DIGEST:END-->
 
