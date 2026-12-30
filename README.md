@@ -16,11 +16,11 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `automatic-speech-recognition` | ❤️ 2,438 | ⬇️ 0 |
-| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) `text-generation` | ❤️ 1,377 | ⬇️ 19,682 |
-| [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) `text-generation` | ❤️ 1,061 | ⬇️ 17,366 |
-| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 2,450 | ⬇️ 99,263 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 12,386 | ⬇️ 600,651 |
+| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `automatic-speech-recognition` | ❤️ 2,872 | ⬇️ 0 |
+| [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) `text-generation` | ❤️ 1,111 | ⬇️ 19,361 |
+| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) `text-generation` | ❤️ 1,393 | ⬇️ 23,342 |
+| [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) `any-to-any` | ❤️ 666 | ⬇️ 702 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 12,450 | ⬇️ 620,206 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
@@ -30,7 +30,7 @@
 - [Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models](http://arxiv.org/abs/2612.47103v1) · `2026-12-29`
 - [Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of ...](http://arxiv.org/abs/2612.47086v1) · `2026-12-29`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-30 14:44 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-30 22:23 MSK</sub>
 
 <!--DIGEST:END-->
 
