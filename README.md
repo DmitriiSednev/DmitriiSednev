@@ -16,11 +16,11 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `automatic-speech-recognition` | ❤️ 3,582 | ⬇️ 0 |
-| [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) `any-to-any` | ❤️ 919 | ⬇️ 702 |
-| [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) `text-generation` | ❤️ 1,218 | ⬇️ 19,361 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 12,619 | ⬇️ 620,206 |
-| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 2,597 | ⬇️ 106,653 |
+| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `automatic-speech-recognition` | ❤️ 3,709 | ⬇️ 0 |
+| [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) `any-to-any` | ❤️ 944 | ⬇️ 3,182 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 12,660 | ⬇️ 639,930 |
+| [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) `text-generation` | ❤️ 1,237 | ⬇️ 21,384 |
+| [sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2) `text-to-video` | ❤️ 679 | ⬇️ 1,919 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
@@ -30,7 +30,7 @@
 - [Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results](http://arxiv.org/abs/2612.49090v1) · `2026-12-30`
 - [Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation](http://arxiv.org/abs/2612.49083v1) · `2026-12-30`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-31 19:16 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2027-01-01 01:36 MSK</sub>
 
 <!--DIGEST:END-->
 
