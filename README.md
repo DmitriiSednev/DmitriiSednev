@@ -16,21 +16,21 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `automatic-speech-recognition` | ❤️ 3,089 | ⬇️ 0 |
-| [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) `text-generation` | ❤️ 1,169 | ⬇️ 19,361 |
-| [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) `any-to-any` | ❤️ 733 | ⬇️ 702 |
-| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) `text-generation` | ❤️ 1,426 | ⬇️ 23,342 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 12,491 | ⬇️ 620,206 |
+| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `automatic-speech-recognition` | ❤️ 3,322 | ⬇️ 0 |
+| [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) `any-to-any` | ❤️ 817 | ⬇️ 702 |
+| [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) `text-generation` | ❤️ 1,198 | ⬇️ 19,361 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 12,557 | ⬇️ 620,206 |
+| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) `image-text-to-text` | ❤️ 2,567 | ⬇️ 106,653 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
-- [Grounding Video Understanding in 4D Motion Evidence](http://arxiv.org/abs/2612.47136v1) · `2026-12-29`
-- [Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deploye...](http://arxiv.org/abs/2612.47121v1) · `2026-12-29`
-- [EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Scree...](http://arxiv.org/abs/2612.47105v1) · `2026-12-29`
-- [Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models](http://arxiv.org/abs/2612.47103v1) · `2026-12-29`
-- [Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of ...](http://arxiv.org/abs/2612.47086v1) · `2026-12-29`
+- [Steering and certified editing with nearest prototypes](http://arxiv.org/abs/2612.49148v1) · `2026-12-30`
+- [Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models](http://arxiv.org/abs/2612.49111v1) · `2026-12-30`
+- [Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs](http://arxiv.org/abs/2612.49102v1) · `2026-12-30`
+- [Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results](http://arxiv.org/abs/2612.49090v1) · `2026-12-30`
+- [Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation](http://arxiv.org/abs/2612.49083v1) · `2026-12-30`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-31 03:58 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-31 10:52 MSK</sub>
 
 <!--DIGEST:END-->
 
