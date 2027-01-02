@@ -16,11 +16,11 @@
 
 | Model | Likes | Downloads |
 |---|---|---|
-| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `automatic-speech-recognition` | ❤️ 4,142 | ⬇️ 284,439 |
-| [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) `any-to-any` | ❤️ 1,047 | ⬇️ 6,204 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 12,804 | ⬇️ 657,885 |
-| [sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2) `text-to-video` | ❤️ 733 | ⬇️ 3,198 |
-| [neuphonic/neutts-mini-1](https://huggingface.co/neuphonic/neutts-mini-1) `text-to-speech` | ❤️ 1,070 | ⬇️ 24,637 |
+| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `automatic-speech-recognition` | ❤️ 4,235 | ⬇️ 284,439 |
+| [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) `any-to-any` | ❤️ 1,092 | ⬇️ 6,204 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `image-text-to-text` | ❤️ 12,861 | ⬇️ 657,885 |
+| [sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2) `text-to-video` | ❤️ 759 | ⬇️ 3,198 |
+| [neuphonic/neutts-mini-1](https://huggingface.co/neuphonic/neutts-mini-1) `text-to-speech` | ❤️ 1,105 | ⬇️ 24,637 |
 
 ### 📄 Fresh LLM/NLP papers (arXiv cs.CL)
 
@@ -30,7 +30,7 @@
 - [Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a V...](http://arxiv.org/abs/2612.51096v1) · `2026-12-31`
 - [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding A...](http://arxiv.org/abs/2612.51095v1) · `2026-12-31`
 
-<sub>🕐 Auto-updated hourly · last refresh: 2027-01-01 23:47 MSK</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2027-01-02 04:54 MSK</sub>
 
 <!--DIGEST:END-->
 
